@@ -21,7 +21,7 @@
 		- Pointers by value to functions
 	- Data Seg Replication
   * Integrating ULFM
-    - MPI_* functions pseudocode [Algorithm design] [imp]  [Special case for send/receive and collective calls]
+    - MPI_* functions pseudocode [Algorithm design] [imp]
     - Explain above in detail [imp]
     - Special case for send/recv
     - comm err handler
