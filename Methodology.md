@@ -4,9 +4,11 @@
 ## Introduction
 ## Background
   * Process failure
+    - Intro
+    - Failure Prediction
   * Replication
-  * Redundancy
-  * Checkpoint
+    - Redundant Computaion
+  * Checkpoint [Recovery]
   * ULFM
 	- What is ULFM?
 	- What functionalities are supported?
@@ -15,7 +17,7 @@
 	- MPI_* functions pseudocode [imp]  [Special case for send/receive and collective calls]
 	- Explain above in detail [imp]
 ## Design
-  * Process Replication [talk about different mapped regions and how user segment is totally different]
+  * Adaptive Process Replication [talk about different mapped regions and how user segment is totally different]
 	- Stack Seg Replication
 	- Heap Seg Replication
 		- Pointers by value to functions
@@ -25,11 +27,13 @@
     - Special case for send/recv
     - comm err handler
   * Checkpointing
+  * Fortran wrapper
+  * Process Manager
 
 ## Experiments
   * Setup
     - Computation configuration
-    - Failure Model
+    - Failure Model [Fault Injection]
   * Plain run with n order redundancy [n = 1, 2, 3]
   * n order redundancy with fault injection
      - random faults [kill any]
@@ -55,33 +59,9 @@
 * Constraints
 	- ASLR [drawback]
 	- Stack Smashing problem [drawback]
-* Process Replication [talk about different mapped regions and how user segment is totally different]
-	- Stack Seg Replication
-	- Heap Seg Replication
-		- Pointers by value to functions
-	- Data Seg Replication
-* Full context Checkpointing
-* ULFM
-	- What is ULFM?
-	- What functionalities are supported?
-	- Explain different functions in detail
-	- How ULFM is used
-	- MPI_* functions pseudocode [imp]  [Special case for send/receive and collective calls]
-	- Explain above in detail [imp]
-* Failure Model
-* Recovery
-* Fault Injection
 * Out of the box support
-* Process Manager
 * Compiler
-* Wrappers for fortran
 
 How this framework support different Fault Tolerance mechanisms.
 
-experiments
-
-* Only Replication
-* Only Checkpointing
-* Only ULFM / process killing and how this framework takes over
-* Combination of these
 
