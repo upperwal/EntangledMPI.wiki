@@ -37,6 +37,18 @@
   * n order redundancy with replication map update
   * n order redundancy with replication map update and fault injection
 
+## Future Work
+  * Failure Predictions
+  * More intelligent process manager
+  * Handling communicator split
+  * Compatibility with more Async MPI_I* functions
+  * Optimizing heap segment container storage for fast insertion/deletion.
+  * MPI_ANY_SOURCE
+
+
+***
+
+
 * Terminologies
 	- Job
 	- Node
@@ -73,10 +85,3 @@ experiments
 * Only ULFM / process killing and how this framework takes over
 * Combination of these
 
-## Future Work
-* Failure Predictions
-* More intelligent process manager
-* Handling communicator split
-* Compatibility with more Async MPI_I* functions
-* Optimizing heap segment container storage for fast insertion/deletion.
-* MPI_ANY_SOURCE
