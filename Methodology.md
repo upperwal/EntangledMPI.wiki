@@ -14,8 +14,6 @@
 	- What functionalities are supported?
 	- Explain different functions in detail
 	- How ULFM is used
-	- MPI_* functions pseudocode [imp]  [Special case for send/receive and collective calls]
-	- Explain above in detail [imp]
 ## Design
   * Adaptive Process Replication [talk about different mapped regions and how user segment is totally different]
 	- Stack Seg Replication
@@ -23,10 +21,12 @@
 		- Pointers by value to functions
 	- Data Seg Replication
   * Integrating ULFM
-    - MPI_* Algorithm design
+    - MPI_* functions pseudocode [Algorithm design] [imp]  [Special case for send/receive and collective calls]
+    - Explain above in detail [imp]
     - Special case for send/recv
     - comm err handler
   * Checkpointing
+  * Restart on failure [compute and replica failure]
   * Fortran wrapper
   * Process Manager
 
