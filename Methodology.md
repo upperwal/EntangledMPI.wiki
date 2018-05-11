@@ -6,9 +6,9 @@
   * Process failure
     - Intro
     - Failure Prediction
+  * Checkpoint [Recovery]
   * Replication
     - Redundant Computaion
-  * Checkpoint [Recovery]
   * ULFM
 	- What is ULFM?
 	- What functionalities are supported?
@@ -21,12 +21,19 @@
 		- Pointers by value to functions
 	- Data Seg Replication
   * Integrating ULFM
+    - Basic Design
+    - comm err handler
     - MPI_* functions pseudocode [Algorithm design] [imp]
     - Explain above in detail [imp]
+    - Handling Collectives
     - Special case for send/recv
-    - comm err handler
   * Checkpointing
-  * Restart on failure [compute and replica failure]
+  * Restart on failure 
+## Checkpointing and Restart
+  * One process failure [if job has more than 1 ranks]
+  * All process [rank] failure in a job [Fail Stop]
+  * More inter checkpointing time because of replication
+## Others
   * Fortran wrapper
   * Process Manager
 
