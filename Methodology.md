@@ -26,9 +26,7 @@
     - MPI_* functions pseudocode [Algorithm design] [imp]
     - Explain above in detail [imp]
     - Handling Collectives
-    - Special case for send/recv
-  * Checkpointing
-  * Restart on failure 
+    - Special case for send/recv 
 ## Checkpointing and Restart
   * One process failure [if job has more than 1 ranks]
   * All process [rank] failure in a job [Fail Stop]
