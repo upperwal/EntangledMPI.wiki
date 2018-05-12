@@ -3,6 +3,10 @@
 ## Abstract
 ## Introduction
 ## Background
+  * Virtual Address Layout
+  * ASLR
+  * Stack Smashing
+  * Pointer Encryption
   * Process failure
     - Intro
     - Failure Prediction
@@ -16,10 +20,20 @@
 	- How ULFM is used
 ## Design
   * Adaptive Process Replication [talk about different mapped regions and how user segment is totally different]
-	- Stack Seg Replication
-	- Heap Seg Replication
-		- Pointers by value to functions
-	- Data Seg Replication
+    * Data Seg Replication
+      
+      Data segment is the memory where global ```initialized``` and ```uninitialized``` variables reside. Memory is allocated and mapped to a variable name during compilation and this mapping does not change during program execution.
+
+      As already referred, this segment is divided into two parts ```initialized``` and ```uninitialized``` segments. Variables initialized with a non zero value goes in the ```initialized``` segment and variables uninitialized or initialized with ```"0"``` goes to uninitialized segment. 
+        
+      On looking at the symbol table of an executable (using ```nm```) one can find four symbols associated with the data segment which are of interest. ```__data_start``` marks the start of initialized data section, ```_edata``` marks the end of initialized data section, ```__bss_start``` marks the start of uninitialized data section and ```_end``` marks the end of uninitialized data section. These symbol cannot be used as variables instead they are only used to extract the boundaries of memory associated with them using ```&``` operator. Ex: ```void *a = &__data_start```.
+
+    * Stack Seg Replication: 
+
+      Stack segment is used for function calling and storing local variables only associated to a particular function. 
+
+    * Heap Seg Replication
+		* Pointers by value to functions
   * Integrating ULFM
     - Basic Design
     - comm err handler
