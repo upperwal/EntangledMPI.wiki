@@ -66,7 +66,7 @@
   * Handling communicator split
   * Compatibility with more Async MPI_I* functions
   * Optimizing heap segment container storage for fast insertion/deletion.
-  * MPI_ANY_SOURCE
+  * Efficient MPI_ANY_SOURCE
 
 
 ***
